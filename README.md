@@ -40,9 +40,9 @@
 ### `~/currently-learning`
 
 ```text
-$ tree interview-sprint/ -L 1        # 30 days · 3h/day · backend & full-stack
+$ tree learning/ -L 1
 
-interview-sprint/
+learning/
 ├── backend/          Node.js internals · REST · NestJS · auth · testing
 ├── databases/        SQL · indexes · EXPLAIN ANALYZE · transactions · locks
 ├── security/         OWASP Top 10 · JWT / OAuth2 / OIDC · RBAC · SSRF · IDOR
@@ -50,9 +50,9 @@ interview-sprint/
 ├── aws-cloud/        IAM · VPC · ECS / Lambda · SQS · CloudWatch · CI/CD
 ├── ai-engineering/   LLM APIs · embeddings · RAG · evals · prompt injection
 ├── cybersecurity/    TCP/IP · Linux · Nmap · TryHackMe labs
-└── english/          technical interviews · STAR stories
+└── english/          technical english · communication
 
-8 directories, 1 goal: ship real, tested, documented work
+8 directories
 ```
 
 ### `~/building`
