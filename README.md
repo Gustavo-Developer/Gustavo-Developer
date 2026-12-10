@@ -95,16 +95,17 @@ interview-sprint/
 ```
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-Developer&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&custom_title=%3E_%20most%20used%20languages" alt="Most used languages" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gustavo-Developer&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9&custom_title=%3E_%20github%20stats" alt="GitHub stats" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gustavo-Developer&theme=github_dark" alt="Contribution activity" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Gustavo-Developer&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D" alt="Streak stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gustavo-Developer&theme=github_dark" alt="Most used languages (by commits)" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gustavo-Developer&theme=github_dark" alt="Repos per language" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gustavo-Developer&bg_color=0D1117&color=C9D1D9&line=39D353&point=C9D1D9&area=true&area_color=39D353&hide_border=true&custom_title=%3E_%20contribution%20activity" alt="Activity graph" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gustavo-Developer&theme=github_dark" alt="GitHub stats" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=Gustavo-Developer&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D" alt="Streak stats" />
 </p>
 
 <!-- ═══════════════════════════════  CONTACT  ═══════════════════════════════ -->
