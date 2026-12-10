@@ -1,13 +1,7 @@
 <!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
 
 ```text
- ██████╗ ██╗   ██╗███████╗████████╗ █████╗ ██╗   ██╗ ██████╗
-██╔════╝ ██║   ██║██╔════╝╚══██╔══╝██╔══██╗██║   ██║██╔═══██╗
-██║  ███╗██║   ██║███████╗   ██║   ███████║██║   ██║██║   ██║
-██║   ██║██║   ██║╚════██║   ██║   ██╔══██║╚██╗ ██╔╝██║   ██║
-╚██████╔╝╚██████╔╝███████║   ██║   ██║  ██║ ╚████╔╝ ╚██████╔╝
- ╚═════╝  ╚═════╝ ╚══════╝   ╚═╝   ╚═╝  ╚═╝  ╚═══╝   ╚═════╝
-         >_ full stack developer · software engineer @ TCS
+>_ full stack developer · software engineer @ TCS · brazil · remote
 ```
 
 <p align="center">
@@ -39,6 +33,39 @@
   "enjoys":    "international teams & complex problems",
   "status":    "always learning ▌"
 }
+```
+
+<!-- ═══════════════════════════════  LEARNING  ═══════════════════════════════ -->
+
+### `~/currently-learning`
+
+```text
+$ tree interview-sprint/ -L 1        # 30 days · 3h/day · backend & full-stack
+
+interview-sprint/
+├── backend/          Node.js internals · REST · NestJS · auth · testing
+├── databases/        SQL · indexes · EXPLAIN ANALYZE · transactions · locks
+├── security/         OWASP Top 10 · JWT / OAuth2 / OIDC · RBAC · SSRF · IDOR
+├── system-design/    caching · queues & DLQ · idempotency · observability
+├── aws-cloud/        IAM · VPC · ECS / Lambda · SQS · CloudWatch · CI/CD
+├── ai-engineering/   LLM APIs · embeddings · RAG · evals · prompt injection
+├── cybersecurity/    TCP/IP · Linux · Nmap · TryHackMe labs
+└── english/          technical interviews · STAR stories
+
+8 directories, 1 goal: ship real, tested, documented work
+```
+
+### `~/building`
+
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│  [wip] Document Intelligence API                                 │
+│        upload a PDF → ask questions → answers grounded in the    │
+│        document, with page citations                             │
+│                                                                  │
+│        node.js · typescript · postgresql + pgvector · s3 ·       │
+│        queue/worker · llm api · react · github actions           │
+└──────────────────────────────────────────────────────────────────┘
 ```
 
 <!-- ═══════════════════════════════  STACK  ═══════════════════════════════ -->
@@ -78,18 +105,6 @@
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gustavo-Developer&bg_color=0D1117&color=C9D1D9&line=39D353&point=C9D1D9&area=true&area_color=39D353&hide_border=true&custom_title=%3E_%20contribution%20activity" alt="Activity graph" />
-</p>
-
-<!-- ═══════════════════════════════  SNAKE  ═══════════════════════════════ -->
-
-### `~/snake`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gustavo-Developer/Gustavo-Developer/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gustavo-Developer/Gustavo-Developer/output/github-snake.svg" />
-    <img alt="Snake eating contributions" src="https://raw.githubusercontent.com/Gustavo-Developer/Gustavo-Developer/output/github-snake-dark.svg" />
-  </picture>
 </p>
 
 <!-- ═══════════════════════════════  CONTACT  ═══════════════════════════════ -->
