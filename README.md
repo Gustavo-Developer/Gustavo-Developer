@@ -95,10 +95,6 @@ learning/
 ```
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gustavo-Developer&theme=github_dark" alt="Contribution activity" />
-</p>
-
-<p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gustavo-Developer&theme=github_dark" alt="Most used languages (by commits)" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gustavo-Developer&theme=github_dark" alt="Repos per language" />
 </p>
